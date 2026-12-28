@@ -4,9 +4,9 @@ class Zbiornik(ElementInstalacji):
     """Reprezentuje zbiornik na ciecz z możliwością zmiany temperatury i objętości"""
 
     CIEPLO_WLASCIWE_WODY = 4186.0 #jednostka: J, kg*K
-    GESTOSC_wODY = 1.0 #jednostka: kg/l
+    GESTOSC_WODY = 1.0 #jednostka: kg/l
 
-    def __init(
+    def __init__(
             self,
             nazwa: str,
             pojemnosc: float = 100.0,
